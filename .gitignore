@@ -1,0 +1,8 @@
+# never commit loan-book data or generated outputs
+*.xlsx
+*.xlsm
+*.csv
+*.ipynb
+data/
+__pycache__/
+~$*
